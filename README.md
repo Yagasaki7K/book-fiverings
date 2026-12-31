@@ -6,6 +6,8 @@
 
 ### Miyamoto Musashi · Edição em Português Brasileiro
 
+> O Livro dos Cinco Anéis (Terra, Água, Fogo, Vento e Vazio) de Miyamoto Musashi, em português brasileiro na linguagem dos dias de hoje (LDH).
+
 Uma leitura em português brasileiro atual do tratado de estratégia que Musashi escreveu em 1645, nos últimos dias de vida. A linguagem busca ser clara e direta, preservando os ensinamentos, as imagens e o sentido da obra. O texto original japonês está em domínio público; esta é uma renderização própria, sem uso de traduções modernas protegidas.
 
 ## Baixar o livro
