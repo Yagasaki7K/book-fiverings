@@ -10,15 +10,14 @@ Uma leitura em português brasileiro atual do tratado de estratégia que Musashi
 
 ## Baixar o livro
 
-Os arquivos abaixo acompanham a **release mais recente**. Novos capítulos nas pastas dos livros atualizam automaticamente os downloads.
+Os arquivos abaixo ficam neste repositório e são gerados diretamente a partir dos capítulos.
 
 | Formato | Download |
 | ------- | -------- |
-| PDF | [Baixar o-livro-dos-cinco-aneis.pdf](https://github.com/Yagasaki7K/book-fiverings/releases/latest/download/o-livro-dos-cinco-aneis.pdf) |
-| EPUB | [Baixar o-livro-dos-cinco-aneis.epub](https://github.com/Yagasaki7K/book-fiverings/releases/latest/download/o-livro-dos-cinco-aneis.epub) |
-| MOBI | [Baixar o-livro-dos-cinco-aneis.mobi](https://github.com/Yagasaki7K/book-fiverings/releases/latest/download/o-livro-dos-cinco-aneis.mobi) |
+| PDF | [Baixar o-livro-dos-cinco-aneis.pdf](https://github.com/Yagasaki7K/book-fiverings/raw/main/o-livro-dos-cinco-aneis.pdf) |
+| EPUB | [Baixar o-livro-dos-cinco-aneis.epub](https://github.com/Yagasaki7K/book-fiverings/raw/main/o-livro-dos-cinco-aneis.epub) |
+| MOBI | [Baixar o-livro-dos-cinco-aneis.mobi](https://github.com/Yagasaki7K/book-fiverings/raw/main/o-livro-dos-cinco-aneis.mobi) |
 
-> Acesse também a [página da release mais recente](https://github.com/Yagasaki7K/book-fiverings/releases/latest).
 
 ---
 
